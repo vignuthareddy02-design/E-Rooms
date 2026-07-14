@@ -1,0 +1,6 @@
+{
+  "name": "E-Rooms Seating Arrangement System",
+  "description": "A smart examination seating arrangement system that automates seat allocation, prevents exam malpractice, and generates printable room charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
